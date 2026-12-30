@@ -1,0 +1,13 @@
+# Tested on Python 3.10.11 with CPU tensors. Choose the PyTorch wheel for your platform.
+torch==2.9.1
+numpy==1.26.4
+scipy==1.10.1
+pandas==2.1.3
+networkx==2.8.8
+scikit-learn==1.7.2
+torch-geometric==2.6.1
+threadpoolctl>=3.1
+psutil==7.1.0
+PyYAML==6.0.3
+tqdm==4.67.3
+requests>=2.31

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reweave-core"
+version = "0.1.0"
+description = "ReWeave core for graph generation with degree and triangle constraints"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.0",
+  "torch-geometric>=2.4",
+  "networkx>=2.8.8",
+  "numpy>=1.24",
+  "scipy>=1.9",
+  "scikit-learn>=1.1",
+  "PyYAML>=6.0",
+  "psutil>=5.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
